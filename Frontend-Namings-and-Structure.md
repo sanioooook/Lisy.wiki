@@ -28,14 +28,14 @@ We have next file tree
 > > _store-name_.store.js
 > > store.js
 
-**Example** for film card component:
+**Example** for product card component:
 
 > components
->> _trip-card_
->>> _trip-card_.component.html  
->>> _trip-card_.component.css  
->>> _trip-card_.component.js  
->>> _trip-card_.component.vue  
+>> _product-card_
+>>> _product-card_.component.html  
+>>> _product-card_.component.css  
+>>> _product-card_.component.js  
+>>> _product-card_.component.vue  
 
 
 **!Important:**
@@ -45,20 +45,20 @@ We have next file tree
 
 ## Vue structures namings
 
-We have prefix for our component - mmt (**M**ake**M**e**T**rip)
+We have prefix for our component - Lisy
 
 So, simple rules for js:
-* name of component's classes with prefix in upper CamelCase - `MmtTripCard`
-* name of views's classes without prefix, but with View in the end of name in upper CamelCase - `FutureTripsView`
+* name of component's classes with prefix in upper CamelCase - `LisyCard`
+* name of views's classes without prefix, but with View in the end of name in upper CamelCase - `FutureLisyView`
 * name of layouts's classes without prefix, but with Layout in the end of name in upper CamelCase - `MenuLayout`
 * component's variables, methods etc - in lower camelCase - `isValid`, `onInput` etc
-* constants are in Snake Case (All Caps) - `TRIP_IN_TRIP`
+* constants are in Snake Case (All Caps) - `LISY_IN_LISY`
 
 About Components Namings (Tags)
-* name property of component (future tag of component) - in kebab-case - so `<mmt-trip-card/>`
-* name property of view (future tag of component) - in kebab-case - so `<future-trips-view/>`
+* name property of component (future tag of component) - in kebab-case - so `<lisy-card/>`
+* name property of view (future tag of component) - in kebab-case - so `<future-lisy-view/>`
 * name property of layout (future tag of component) - in kebab-case - so `<menu-layout/>`
-* name of properties for component, layout, etc - in lower camelCase - so `<mmt-trip-card isHorisontal/>`
+* name of properties for component, layout, etc - in lower camelCase - so `<lisy-card isHorisontal/>`
 
 ## CSS 
 
@@ -75,7 +75,7 @@ About Components Namings (Tags)
 ## Routes names
 
 ### Frontend
-in kebab - `/future-trips`
+in kebab - `/future-lisy`
 
 ### API
 in lower camelCase - `api/userSettings`
